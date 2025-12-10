@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488940866868",
+    "project_id": "tugasw11",
+    "storage_bucket": "tugasw11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488940866868:android:15e3930e8b5e5b15662961",
+        "android_client_info": {
+          "package_name": "com.example.myfirestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_GEQ3yQdHCoQNgskFT76XKYQFpqsmD7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
